@@ -57,3 +57,26 @@ monster_tree = Monster("Plant", "Tree", 300, 70, "Fire")
 print(monster_mushroom)
 print(monster_bird)
 print(monster_tree)
+
+print()
+
+class Weapons:
+    def __init__(self, type, name, attack, element):
+        self.type = type
+        self.name = name
+        self.attack = attack
+        self.element = element
+    def __str__(self):
+        return (f"Weapon Type: {self.type}\n  "
+                f"Name: {self.name}\n  "
+                f"Attack: {self.attack}\n  "
+                f"Element: {self.element}\n")
+
+
+weapon_basic_sword = Weapons("Sword", "Basic sword", 100, "Normal")
+weapon_basic_staff = Weapons("Staff", "Basic staff", 75, "Fire")
+weapon_stone_spear = Weapons("Spear", "Stone Spear", 120, "Stone")
+
+print(weapon_basic_sword)
+print(weapon_basic_staff)
+print(weapon_stone_spear)
